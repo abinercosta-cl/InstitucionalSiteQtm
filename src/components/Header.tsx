@@ -11,7 +11,7 @@ export function Header() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-ink/95 backdrop-blur">
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
-        <a href="#topo" className="text-lg" onClick={close}>
+        <a href="#topo" className="group rounded-md text-base outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-4 focus-visible:ring-offset-ink" aria-label="Quantum — voltar ao topo" onClick={close}>
           <Logo />
         </a>
 
